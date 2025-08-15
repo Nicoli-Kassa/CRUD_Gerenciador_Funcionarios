@@ -1,6 +1,7 @@
 # CRUD - Gerenciador de Funcionários
 
 Este projeto é uma aplicação web CRUD (Create, Read, Update, Delete) para gerenciamento de funcionários, desenvolvida com React no frontend e uma API REST no backend. O objetivo é permitir ao usuário cadastrar, listar, editar e remover funcionários, tudo com uma interface moderna e responsiva.
+
 ---
 
 ## Funcionalidades
